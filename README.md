@@ -186,4 +186,8 @@ Dengan integrasi tersebut, proyek menunjukkan penerapan ekosistem Big Data untuk
 
 Proyek ini dibuat sebagai bagian dari tugas akhir mata kuliah **Analisis Big Data**.
 
+1. Fardaniyah Hazhiratul Dzauq
+2. Fherenilla Anandianus
+3. Ismatul Izza
+
 Repository: https://github.com/fherenillaa/google-analytics-customer
