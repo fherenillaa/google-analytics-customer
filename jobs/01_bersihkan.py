@@ -4,9 +4,6 @@ HDFS = "hdfs://namenode:8020/user/hadoop"
 spark = SparkSession.builder.appName("UAS-01-Pembersihan").getOrCreate()
 
 # 1. BACA DATA MENTAH
-# Semua kolom dibaca sebagai teks dulu (inferSchema dimatikan supaya cepat
-# dan supaya fullVisitorId tidak berubah jadi angka).
-# escape='"' wajib: kolom JSON di file ini berisi tanda kutip yang ditulis "".
 mentah = (spark.read
           .option("header", True)
           .option("quote", '"')
@@ -16,7 +13,7 @@ print("Nama kolom:", mentah.columns)
 n_mentah = mentah.count()
 print("Jumlah baris mentah:", n_mentah)
 
-# 2. BUANG DUPLIKAT (baris yang sama persis)
+# 2. BUANG DUPLIKAT
 tanpa_dup = mentah.dropDuplicates()
 n_tanpa_dup = tanpa_dup.count()
 print("Duplikat dibuang:", n_mentah - n_tanpa_dup)
@@ -41,7 +38,7 @@ data = tanpa_dup.select(
 )
 
 # 4. PERBAIKI NILAI KOSONG DAN TIPE DATA
-# Revenue kosong = sesi tanpa pembelian, jadi diisi 0 (BUKAN dibuang).
+# Revenue kosong = sesi tanpa pembelian, jadi diisi 0.
 # Satuan revenue adalah mikro-dolar, jadi dibagi 1.000.000 supaya jadi USD.
 data = (data
     .withColumn("revenue", F.coalesce("revenue_mikro", F.lit(0.0)) / 1000000)
