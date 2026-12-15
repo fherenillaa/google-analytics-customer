@@ -52,9 +52,8 @@ Selain itu, data sesi diubah menjadi event berformat JSONL, kemudian dikirimkan 
 5. **Analisis data:** Menggunakan `02_analisis.py` untuk menjawab empat pertanyaan bisnis.
 6. **Integrasi Cassandra:** Menyimpan hasil analisis batch ke tabel Cassandra melalui `03_ke_cassandra.py`.
 7. **Pembuatan event:** Mengubah data sesi menjadi file JSONL menggunakan `04_buat_event.py`.
-8. **Pengiriman event ke Kafka:** Mengirimkan data event dari HDFS ke topic Kafka `sesi` menggunakan `06_kirim_kafka.py`.
-9. **Pemrosesan streaming:** Menggunakan `05_streaming.py` untuk membaca event dari Kafka, melakukan agregasi per jam, dan menyimpan hasilnya ke Cassandra.
-10. **Visualisasi:** Menggunakan Jupyter Notebook untuk menyajikan hasil analisis dalam bentuk visualisasi.
+8. **Pemrosesan streaming:** Menggunakan `05_streaming.py` untuk membaca event dari Kafka, melakukan agregasi per jam, dan menyimpan hasilnya ke Cassandra.
+9. **Visualisasi:** Menggunakan Jupyter Notebook untuk menyajikan hasil analisis dalam bentuk visualisasi.
 
 ## Struktur Direktori
 
