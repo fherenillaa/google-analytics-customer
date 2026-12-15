@@ -19,7 +19,7 @@ Dataset yang digunakan adalah **Google Analytics Customer Revenue Prediction** y
 
 - **Nama file:** `train.csv`
 - **Jumlah data:** 903.653 baris
-- **Jumlah kolom:** 12
+- **Jumlah kolom:** 14
 - **Periode data:** Agustus 2016 – Juli 2017
 
 Dataset berisi informasi aktivitas pengunjung website, seperti channel akuisisi, negara, waktu kunjungan, jumlah kunjungan, dan pendapatan transaksi.
