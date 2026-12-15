@@ -69,7 +69,6 @@ google-analytics-customer/
 │   ├── 03_ke_cassandra.py
 │   ├── 04_buat_event.py
 │   ├── 05_streaming.py
-│   └── 06_kirim_kafka.py
 │
 ├── docker-compose.yml
 ├── config
